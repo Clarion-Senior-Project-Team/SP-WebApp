@@ -2,9 +2,6 @@ import "./nav-bar.css";
 import Tab from "../Tab/tab";
 
 const NavBar = (props) => {
-
-
-
     return (
 
         <div className="NavBar">
